@@ -1,0 +1,2 @@
+source /home/aditya/esp/esp32-location-mesh/fixed_node/build/gdbinit/symbols
+source /home/aditya/esp/esp32-location-mesh/fixed_node/build/gdbinit/connect

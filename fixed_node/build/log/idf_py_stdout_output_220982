@@ -1,0 +1,75 @@
+Command: ninja flash
+[1/5] cd /home/aditya/esp/esp32-location-mesh/fixed_node/build/esp-idf/esptool_py && /home/aditya/.espressif/python_env/idf5.5_py3.14_env/bin/python /home/aditya/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/aditya/esp/esp32-location-mesh/fixed_node/build/partition_table/partition-table.bin /home/aditya/esp/esp32-location-mesh/fixed_node/build/fixed_node.bin
+fixed_node.bin binary size 0xd7030 bytes. Smallest app partition is 0x100000 bytes. 0x28fd0 bytes (16%) free.
+[2/5] Performing build step for 'bootloader'
+[1/1] cd /home/aditya/esp/esp32-location-mesh/fixed_node/build/bootloader/esp-idf/esptool_py && /home/aditya/.espressif/python_env/idf5.5_py3.14_env/bin/python /home/aditya/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 /home/aditya/esp/esp32-location-mesh/fixed_node/build/bootloader/bootloader.bin
+Bootloader binary size 0x55d0 bytes. 0x1a30 bytes (23%) free.
+[3/5] No install step for 'bootloader'
+[4/5] Completed 'bootloader'
+[4/5] cd /home/aditya/esp/esp-idf/components/esptool_py && /usr/bin/cmake -D IDF_PATH=/home/aditya/esp/esp-idf -D "SERIAL_TOOL=/home/aditya/.espressif/python_env/idf5.5_py3.14_env/bin/python;;/home/aditya/esp/esp-idf/components/esptool_py/esptool/esptool.py;--chip;esp32s2" -D "SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args" -D WORKING_DIRECTORY=/home/aditya/esp/esp32-location-mesh/fixed_node/build -P /home/aditya/esp/esp-idf/components/esptool_py/run_serial_tool.cmake
+esptool.py --chip esp32s2 -p /dev/ttyUSB0 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 80m --flash_size 2MB 0x1000 bootloader/bootloader.bin 0x10000 fixed_node.bin 0x8000 partition_table/partition-table.bin
+esptool.py v4.12.dev1
+Serial port /dev/ttyUSB0
+Connecting....
+Chip is ESP32-S2R2 (revision v1.0)
+Features: WiFi, No Embedded Flash, Embedded PSRAM 2MB, ADC and temperature sensor calibration in BLK2 of efuse V2
+Crystal is 40MHz
+MAC: 80:65:99:41:23:a0
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00001000 to 0x00006fff...
+Flash will be erased from 0x00010000 to 0x000e7fff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+SHA digest in image updated
+Compressed 21968 bytes to 13876...
+Writing at 0x00001000... (100 %)
+Wrote 21968 bytes (13876 compressed) at 0x00001000 in 0.7 seconds (effective 269.0 kbit/s)...
+Hash of data verified.
+Compressed 880688 bytes to 552194...
+Writing at 0x00010000... (2 %)
+Writing at 0x0001cb0e... (5 %)
+Writing at 0x0002628d... (8 %)
+Writing at 0x00030890... (11 %)
+Writing at 0x000365b8... (14 %)
+Writing at 0x0003c2f3... (17 %)
+Writing at 0x000420a9... (20 %)
+Writing at 0x00047e34... (23 %)
+Writing at 0x0004d944... (26 %)
+Writing at 0x000538ee... (29 %)
+Writing at 0x00059ab7... (32 %)
+Writing at 0x0005fa4b... (35 %)
+Writing at 0x00065053... (38 %)
+Writing at 0x0006a2ce... (41 %)
+Writing at 0x0006f428... (44 %)
+Writing at 0x00074bdb... (47 %)
+Writing at 0x0007a272... (50 %)
+Writing at 0x0007f89c... (52 %)
+Writing at 0x00084f84... (55 %)
+Writing at 0x0008aeb3... (58 %)
+Writing at 0x00090d28... (61 %)
+Writing at 0x000966b5... (64 %)
+Writing at 0x0009c327... (67 %)
+Writing at 0x000a20d2... (70 %)
+Writing at 0x000a78d4... (73 %)
+Writing at 0x000ad6a1... (76 %)
+Writing at 0x000b3097... (79 %)
+Writing at 0x000b882f... (82 %)
+Writing at 0x000c315c... (85 %)
+Writing at 0x000c9a35... (88 %)
+Writing at 0x000d14dd... (91 %)
+Writing at 0x000d7532... (94 %)
+Writing at 0x000ddcac... (97 %)
+Writing at 0x000e2e07... (100 %)
+Wrote 880688 bytes (552194 compressed) at 0x00010000 in 12.7 seconds (effective 555.9 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 103...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (103 compressed) at 0x00008000 in 0.1 seconds (effective 460.2 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...

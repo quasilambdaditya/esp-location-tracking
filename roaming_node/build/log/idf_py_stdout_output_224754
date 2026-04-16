@@ -1,0 +1,412 @@
+Command: /home/aditya/.espressif/python_env/idf5.5_py3.14_env/bin/python /home/aditya/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB1 -b 115200 --toolchain-prefix xtensa-esp32s2-elf- --target esp32s2 --revision 0 /home/aditya/esp/esp32-location-mesh/roaming_node/build/roaming_node.elf /home/aditya/esp/esp32-location-mesh/roaming_node/build/bootloader/bootloader.elf -m '/home/aditya/.espressif/python_env/idf5.5_py3.14_env/bin/python' '/home/aditya/esp/esp-idf/tools/idf.py' '-p' '/dev/ttyUSB1'
+ESP-ROM:esp32s2-rc4-20191025
+Build:Oct 25 2019
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3ffe5110,len:0x1690
+load:0x4004a000,len:0xb18
+load:0x4004e000,len:0x33d0
+entry 0x4004a1c4
+[0;32mI (21) boot: ESP-IDF v5.5.1 2nd stage bootloader[0m
+[0;32mI (21) boot: compile time Apr  8 2026 22:04:08[0m
+[0;32mI (22) boot: chip revision: v1.0[0m
+[0;32mI (22) boot: efuse block revision: v0.2[0m
+[0;32mI (26) boot.esp32s2: SPI Speed      : 80MHz[0m
+[0;32mI (30) boot.esp32s2: SPI Mode       : DIO[0m
+[0;32mI (33) boot.esp32s2: SPI Flash Size : 2MB[0m
+[0;32mI (37) boot: Enabling RNG early entropy source...[0m
+[0;32mI (41) boot: Partition Table:[0m
+[0;32mI (44) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (50) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (57) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (63) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (70) boot: End of partition table[0m
+[0;32mI (73) esp_image: segment 0: paddr=00010020 vaddr=3f000020 size=191a0h (102816) map[0m
+[0;32mI (102) esp_image: segment 1: paddr=000291c8 vaddr=3ffca680 size=038b4h ( 14516) load[0m
+[0;32mI (105) esp_image: segment 2: paddr=0002ca84 vaddr=40024000 size=03594h ( 13716) load[0m
+[0;32mI (109) esp_image: segment 3: paddr=00030020 vaddr=40080020 size=7f35ch (521052) map[0m
+[0;32mI (218) esp_image: segment 4: paddr=000af384 vaddr=40027594 size=130e4h ( 78052) load[0m
+[0;32mI (238) esp_image: segment 5: paddr=000c2470 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (249) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (250) boot: Disabling RNG early entropy source...[0m
+[0;32mI (259) cache: Instruction cache 	: size 8KB, 4Ways, cache line size 32Byte[0m
+[0;32mI (259) cache: Data cache 		: size 8KB, 4Ways, cache line size 32Byte[0m
+[0;32mI (272) cpu_start: Unicore app[0m
+[0;32mI (280) cpu_start: Pro cpu start user code[0m
+[0;32mI (280) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (280) app_init: Application information:[0m
+[0;32mI (280) app_init: Project name:     roaming_node[0m
+[0;32mI (284) app_init: App version:      1[0m
+[0;32mI (288) app_init: Compile time:     Apr  8 2026 22:04:02[0m
+[0;32mI (293) app_init: ELF file SHA256:  6cb6f0723...[0m
+[0;32mI (297) app_init: ESP-IDF:          v5.5.1[0m
+[0;32mI (301) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (305) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (309) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (313) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (319) heap_init: At 3FFD2098 len 00029F68 (167 KiB): RAM[0m
+[0;32mI (324) heap_init: At 3FFFC000 len 00003A10 (14 KiB): RAM[0m
+[0;32mI (329) heap_init: At 3FF9E000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (335) spi_flash: detected chip: generic[0m
+[0;32mI (338) spi_flash: flash io: dio[0m
+[0;33mW (341) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (354) main_task: Started on CPU0[0m
+[0;32mI (354) main_task: Calling app_main()[0m
+[0;32mI (354) ROAMING: ========== Roaming Node 1 Booting ==========[0m
+[0;32mI (384) wifi:wifi driver task: 3ffff874, prio:23, stack:6656, core=0[0m
+[0;32mI (384) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (384) wifi:wifi certification version: v7.0[0m
+[0;32mI (384) wifi:config NVS flash: enabled[0m
+[0;32mI (384) wifi:config nano formatting: disabled[0m
+[0;32mI (394) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (394) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (404) wifi:Init management short buffer num: 32[0m
+[0;32mI (404) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (414) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (414) wifi:Init static rx buffer num: 10[0m
+[0;32mI (414) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (424) wifi_init: rx ba win: 6[0m
+[0;32mI (424) wifi_init: accept mbox: 6[0m
+[0;32mI (424) wifi_init: tcpip mbox: 32[0m
+[0;32mI (434) wifi_init: udp mbox: 6[0m
+[0;32mI (434) wifi_init: tcp mbox: 6[0m
+[0;32mI (434) wifi_init: tcp tx win: 5760[0m
+[0;32mI (444) wifi_init: tcp rx win: 5760[0m
+[0;32mI (444) wifi_init: tcp mss: 1440[0m
+[0;32mI (444) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (444) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (454) phy_init: phy_version 2620,f8f9319,Feb  6 2025,14:35:09[0m
+[0;32mI (504) wifi:mode : softAP (80:65:99:e9:ce:0f)[0m
+[0;32mI (504) wifi:Total power save buffer number: 16[0m
+[0;32mI (504) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (504) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (514) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.6.1[0m
+[0;32mI (514) wifi:Set ps type: 0, coexist: 0[0m
+
+[0;32mI (524) ROAMING: AP MAC: 80:65:99:E9:CE:0F[0m
+[0;32mI (524) ROAMING: FTM responder SSID: ftm-roaming-01 channel: 1 (AP-ONLY)[0m
+[0;32mI (534) ROAMING: Beacon task started  interval=1000ms  ch=1[0m
+[1;31mE (534) ESPNOW: esp now not init![0m
+[1;31mE (544) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[0;32mI (544) ROAMING: ========== Roaming Node 1 Ready ==========[0m
+[0;32mI (554) ROAMING: FTM responder: active  |  Beacon: 1000ms interval[0m
+[0;32mI (554) main_task: Returned from app_main()[0m
+[1;31mE (1534) ESPNOW: esp now not init![0m
+[1;31mE (1534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (2534) ESPNOW: esp now not init![0m
+[1;31mE (2534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (3534) ESPNOW: esp now not init![0m
+[1;31mE (3534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (4534) ESPNOW: esp now not init![0m
+[1;31mE (4534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (5534) ESPNOW: esp now not init![0m
+[1;31mE (5534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (6534) ESPNOW: esp now not init![0m
+[1;31mE (6534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (7534) ESPNOW: esp now not init![0m
+[1;31mE (7534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (8534) ESPNOW: esp now not init![0m
+[1;31mE (8534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (9534) ESPNOW: esp now not init![0m
+[1;31mE (9534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (10534) ESPNOW: esp now not init![0m
+[1;31mE (10534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (11534) ESPNOW: esp now not init![0m
+[1;31mE (11534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (12534) ESPNOW: esp now not init![0m
+[1;31mE (12534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (13534) ESPNOW: esp now not init![0m
+[1;31mE (13534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (14534) ESPNOW: esp now not init![0m
+[1;31mE (14534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (15534) ESPNOW: esp now not init![0m
+[1;31mE (15534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (16534) ESPNOW: esp now not init![0m
+[1;31mE (16534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (17534) ESPNOW: esp now not init![0m
+[1;31mE (17534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (18534) ESPNOW: esp now not init![0m
+[1;31mE (18534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (19534) ESPNOW: esp now not init![0m
+[1;31mE (19534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (20534) ESPNOW: esp now not init![0m
+[1;31mE (20534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (21534) ESPNOW: esp now not init![0m
+[1;31mE (21534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (22534) ESPNOW: esp now not init![0m
+[1;31mE (22534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (23534) ESPNOW: esp now not init![0m
+[1;31mE (23534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (24534) ESPNOW: esp now not init![0m
+[1;31mE (24534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (25534) ESPNOW: esp now not init![0m
+[1;31mE (25534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (26534) ESPNOW: esp now not init![0m
+[1;31mE (26534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (27534) ESPNOW: esp now not init![0m
+[1;31mE (27534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (28534) ESPNOW: esp now not init![0m
+[1;31mE (28534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (29534) ESPNOW: esp now not init![0m
+[1;31mE (29534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (30534) ESPNOW: esp now not init![0m
+[1;31mE (30534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (31534) ESPNOW: esp now not init![0m
+[1;31mE (31534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (32534) ESPNOW: esp now not init![0m
+[1;31mE (32534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (33534) ESPNOW: esp now not init![0m
+[1;31mE (33534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (34534) ESPNOW: esp now not init![0m
+[1;31mE (34534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (35534) ESPNOW: esp now not init![0m
+[1;31mE (35534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (36534) ESPNOW: esp now not init![0m
+[1;31mE (36534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (37534) ESPNOW: esp now not init![0m
+[1;31mE (37534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (38534) ESPNOW: esp now not init![0m
+[1;31mE (38534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (39534) ESPNOW: esp now not init![0m
+[1;31mE (39534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (40534) ESPNOW: esp now not init![0m
+[1;31mE (40534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (41534) ESPNOW: esp now not init![0m
+[1;31mE (41534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (42534) ESPNOW: esp now not init![0m
+[1;31mE (42534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (43534) ESPNOW: esp now not init![0m
+[1;31mE (43534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (44534) ESPNOW: esp now not init![0m
+[1;31mE (44534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (45534) ESPNOW: esp now not init![0m
+[1;31mE (45534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (46534) ESPNOW: esp now not init![0m
+[1;31mE (46534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (47534) ESPNOW: esp now not init![0m
+[1;31mE (47534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (48534) ESPNOW: esp now not init![0m
+[1;31mE (48534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (49534) ESPNOW: esp now not init![0m
+[1;31mE (49534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (50534) ESPNOW: esp now not init![0m
+[1;31mE (50534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (51534) ESPNOW: esp now not init![0m
+[1;31mE (51534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (52534) ESPNOW: esp now not init![0m
+[1;31mE (52534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (53534) ESPNOW: esp now not init![0m
+[1;31mE (53534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (54534) ESPNOW: esp now not init![0m
+[1;31mE (54534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (55534) ESPNOW: esp now not init![0m
+[1;31mE (55534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (56534) ESPNOW: esp now not init![0m
+[1;31mE (56534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (57534) ESPNOW: esp now not init![0m
+[1;31mE (57534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (58534) ESPNOW: esp now not init![0m
+[1;31mE (58534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (59534) ESPNOW: esp now not init![0m
+[1;31mE (59534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (60534) ESPNOW: esp now not init![0m
+[1;31mE (60534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (61534) ESPNOW: esp now not init![0m
+[1;31mE (61534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (62534) ESPNOW: esp now not init![0m
+[1;31mE (62534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (63534) ESPNOW: esp now not init![0m
+[1;31mE (63534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (64534) ESPNOW: esp now not init![0m
+[1;31mE (64534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (65534) ESPNOW: esp now not init![0m
+[1;31mE (65534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (66534) ESPNOW: esp now not init![0m
+[1;31mE (66534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (67534) ESPNOW: esp now not init![0m
+[1;31mE (67534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (68534) ESPNOW: esp now not init![0m
+[1;31mE (68534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (69534) ESPNOW: esp now not init![0m
+[1;31mE (69534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (70534) ESPNOW: esp now not init![0m
+[1;31mE (70534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (71534) ESPNOW: esp now not init![0m
+[1;31mE (71534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (72534) ESPNOW: esp now not init![0m
+[1;31mE (72534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (73534) ESPNOW: esp now not init![0m
+[1;31mE (73534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (74534) ESPNOW: esp now not init![0m
+[1;31mE (74534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (75534) ESPNOW: esp now not init![0m
+[1;31mE (75534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (76534) ESPNOW: esp now not init![0m
+[1;31mE (76534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (77534) ESPNOW: esp now not init![0m
+[1;31mE (77534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (78534) ESPNOW: esp now not init![0m
+[1;31mE (78534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (79534) ESPNOW: esp now not init![0m
+[1;31mE (79534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (80534) ESPNOW: esp now not init![0m
+[1;31mE (80534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (81534) ESPNOW: esp now not init![0m
+[1;31mE (81534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (82534) ESPNOW: esp now not init![0m
+[1;31mE (82534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (83534) ESPNOW: esp now not init![0m
+[1;31mE (83534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (84534) ESPNOW: esp now not init![0m
+[1;31mE (84534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (85534) ESPNOW: esp now not init![0m
+[1;31mE (85534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (86534) ESPNOW: esp now not init![0m
+[1;31mE (86534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (87534) ESPNOW: esp now not init![0m
+[1;31mE (87534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (88534) ESPNOW: esp now not init![0m
+[1;31mE (88534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (89534) ESPNOW: esp now not init![0m
+[1;31mE (89534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (90534) ESPNOW: esp now not init![0m
+[1;31mE (90534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (91534) ESPNOW: esp now not init![0m
+[1;31mE (91534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (92534) ESPNOW: esp now not init![0m
+[1;31mE (92534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (93534) ESPNOW: esp now not init![0m
+[1;31mE (93534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (94534) ESPNOW: esp now not init![0m
+[1;31mE (94534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (95534) ESPNOW: esp now not init![0m
+[1;31mE (95534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (96534) ESPNOW: esp now not init![0m
+[1;31mE (96534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (97534) ESPNOW: esp now not init![0m
+[1;31mE (97534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (98534) ESPNOW: esp now not init![0m
+[1;31mE (98534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (99534) ESPNOW: esp now not init![0m
+[1;31mE (99534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (100534) ESPNOW: esp now not init![0m
+[1;31mE (100534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (101534) ESPNOW: esp now not init![0m
+[1;31mE (101534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (102534) ESPNOW: esp now not init![0m
+[1;31mE (102534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (103534) ESPNOW: esp now not init![0m
+[1;31mE (103534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (104534) ESPNOW: esp now not init![0m
+[1;31mE (104534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (105534) ESPNOW: esp now not init![0m
+[1;31mE (105534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (106534) ESPNOW: esp now not init![0m
+[1;31mE (106534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (107534) ESPNOW: esp now not init![0m
+[1;31mE (107534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (108534) ESPNOW: esp now not init![0m
+[1;31mE (108534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (109534) ESPNOW: esp now not init![0m
+[1;31mE (109534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (110534) ESPNOW: esp now not init![0m
+[1;31mE (110534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (111534) ESPNOW: esp now not init![0m
+[1;31mE (111534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (112534) ESPNOW: esp now not init![0m
+[1;31mE (112534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (113534) ESPNOW: esp now not init![0m
+[1;31mE (113534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (114534) ESPNOW: esp now not init![0m
+[1;31mE (114534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (115534) ESPNOW: esp now not init![0m
+[1;31mE (115534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (116534) ESPNOW: esp now not init![0m
+[1;31mE (116534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (117534) ESPNOW: esp now not init![0m
+[1;31mE (117534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (118534) ESPNOW: esp now not init![0m
+[1;31mE (118534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (119534) ESPNOW: esp now not init![0m
+[1;31mE (119534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (120534) ESPNOW: esp now not init![0m
+[1;31mE (120534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (121534) ESPNOW: esp now not init![0m
+[1;31mE (121534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (122534) ESPNOW: esp now not init![0m
+[1;31mE (122534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (123534) ESPNOW: esp now not init![0m
+[1;31mE (123534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (124534) ESPNOW: esp now not init![0m
+[1;31mE (124534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (125534) ESPNOW: esp now not init![0m
+[1;31mE (125534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (126534) ESPNOW: esp now not init![0m
+[1;31mE (126534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (127534) ESPNOW: esp now not init![0m
+[1;31mE (127534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (128534) ESPNOW: esp now not init![0m
+[1;31mE (128534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (129534) ESPNOW: esp now not init![0m
+[1;31mE (129534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (130534) ESPNOW: esp now not init![0m
+[1;31mE (130534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (131534) ESPNOW: esp now not init![0m
+[1;31mE (131534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (132534) ESPNOW: esp now not init![0m
+[1;31mE (132534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (133534) ESPNOW: esp now not init![0m
+[1;31mE (133534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (134534) ESPNOW: esp now not init![0m
+[1;31mE (134534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (135534) ESPNOW: esp now not init![0m
+[1;31mE (135534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (136534) ESPNOW: esp now not init![0m
+[1;31mE (136534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (137534) ESPNOW: esp now not init![0m
+[1;31mE (137534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (138534) ESPNOW: esp now not init![0m
+[1;31mE (138534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (139534) ESPNOW: esp now not init![0m
+[1;31mE (139534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (140534) ESPNOW: esp now not init![0m
+[1;31mE (140534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (141534) ESPNOW: esp now not init![0m
+[1;31mE (141534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (142534) ESPNOW: esp now not init![0m
+[1;31mE (142534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (143534) ESPNOW: esp now not init![0m
+[1;31mE (143534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (144534) ESPNOW: esp now not init![0m
+[1;31mE (144534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (145534) ESPNOW: esp now not init![0m
+[1;31mE (145534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (146534) ESPNOW: esp now not init![0m
+[1;31mE (146534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (147534) ESPNOW: esp now not init![0m
+[1;31mE (147534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (148534) ESPNOW: esp now not init![0m
+[1;31mE (148534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (149534) ESPNOW: esp now not init![0m
+[1;31mE (149534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (150534) ESPNOW: esp now not init![0m
+[1;31mE (150534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (151534) ESPNOW: esp now not init![0m
+[1;31mE (151534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (152534) ESPNOW: esp now not init![0m
+[1;31mE (152534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (153534) ESPNOW: esp now not init![0m
+[1;31mE (153534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (154534) ESPNOW: esp now not init![0m
+[1;31mE (154534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (155534) ESPNOW: esp now not init![0m
+[1;31mE (155534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (156534) ESPNOW: esp now not init![0m
+[1;31mE (156534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (157534) ESPNOW: esp now not init![0m
+[1;31mE (157534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (158534) ESPNOW: esp now not init![0m
+[1;31mE (158534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m
+[1;31mE (159534) ESPNOW: esp now not init![0m
+[1;31mE (159534) ROAMING: esp_now_send: ESP_ERR_ESPNOW_NOT_INIT[0m

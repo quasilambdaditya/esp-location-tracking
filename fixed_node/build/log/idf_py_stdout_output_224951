@@ -1,0 +1,281 @@
+Command: /home/aditya/.espressif/python_env/idf5.5_py3.14_env/bin/python /home/aditya/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32s2-elf- --target esp32s2 --revision 0 /home/aditya/esp/esp32-location-mesh/fixed_node/build/fixed_node.elf /home/aditya/esp/esp32-location-mesh/fixed_node/build/bootloader/bootloader.elf -m '/home/aditya/.espressif/python_env/idf5.5_py3.14_env/bin/python' '/home/aditya/esp/esp-idf/tools/idf.py' '-p' '/dev/ttyUSB0'
+ESP-ROM:esp32s2-rc4-20191025
+Build:Oct 25 2019
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3ffe5110,len:0x1690
+load:0x4004a000,len:0xb18
+load:0x4004e000,len:0x33d0
+entry 0x4004a1c4
+[0;32mI (21) boot: ESP-IDF v5.5.1 2nd stage bootloader[0m
+[0;32mI (21) boot: compile time Apr  8 2026 21:55:55[0m
+[0;32mI (22) boot: chip revision: v1.0[0m
+[0;32mI (22) boot: efuse block revision: v0.2[0m
+[0;32mI (26) boot.esp32s2: SPI Speed      : 80MHz[0m
+[0;32mI (30) boot.esp32s2: SPI Mode       : DIO[0m
+[0;32mI (33) boot.esp32s2: SPI Flash Size : 2MB[0m
+[0;32mI (37) boot: Enabling RNG early entropy source...[0m
+[0;32mI (41) boot: Partition Table:[0m
+[0;32mI (44) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (50) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (57) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (63) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (70) boot: End of partition table[0m
+[0;32mI (73) esp_image: segment 0: paddr=00010020 vaddr=3f000020 size=1f4a0h (128160) map[0m
+[0;32mI (107) esp_image: segment 1: paddr=0002f4c8 vaddr=3ffcac20 size=00b50h (  2896) load[0m
+[0;32mI (108) esp_image: segment 2: paddr=00030020 vaddr=40080020 size=9cc98h (642200) map[0m
+[0;32mI (241) esp_image: segment 3: paddr=000cccc0 vaddr=3ffcb770 size=02d84h ( 11652) load[0m
+[0;32mI (243) esp_image: segment 4: paddr=000cfa4c vaddr=40024000 size=16c20h ( 93216) load[0m
+[0;32mI (268) esp_image: segment 5: paddr=000e6674 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (279) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (279) boot: Disabling RNG early entropy source...[0m
+[0;32mI (289) cache: Instruction cache 	: size 8KB, 4Ways, cache line size 32Byte[0m
+[0;32mI (289) cache: Data cache 		: size 8KB, 4Ways, cache line size 32Byte[0m
+[0;32mI (304) cpu_start: Unicore app[0m
+[0;32mI (312) cpu_start: Pro cpu start user code[0m
+[0;32mI (312) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (312) app_init: Application information:[0m
+[0;32mI (312) app_init: Project name:     fixed_node[0m
+[0;32mI (316) app_init: App version:      1[0m
+[0;32mI (319) app_init: Compile time:     Apr  8 2026 21:54:48[0m
+[0;32mI (324) app_init: ELF file SHA256:  1011a497d...[0m
+[0;32mI (329) app_init: ESP-IDF:          v5.5.1[0m
+[0;32mI (332) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (336) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (340) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (344) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (350) heap_init: At 3FFD2D90 len 00029270 (164 KiB): RAM[0m
+[0;32mI (356) heap_init: At 3FFFC000 len 00003A10 (14 KiB): RAM[0m
+[0;32mI (361) heap_init: At 3FF9E000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (367) spi_flash: detected chip: generic[0m
+[0;32mI (370) spi_flash: flash io: dio[0m
+[0;33mW (373) spi_flash: Detected size(8192k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (386) main_task: Started on CPU0[0m
+[0;32mI (386) main_task: Calling app_main()[0m
+[0;32mI (386) FIXED: === Fixed Node 0  Pos=(0.0, 0.0)m ===[0m
+[0;32mI (406) FIXED: ESP32 AP IP set to 192.168.5.1[0m
+[0;32mI (416) wifi:wifi driver task: 3ffff4b0, prio:23, stack:6656, core=0[0m
+[0;32mI (416) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (416) wifi:wifi certification version: v7.0[0m
+[0;32mI (416) wifi:config NVS flash: enabled[0m
+[0;32mI (416) wifi:config nano formatting: disabled[0m
+[0;32mI (426) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (426) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (436) wifi:Init management short buffer num: 32[0m
+[0;32mI (436) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (446) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (446) wifi:Init static rx buffer num: 10[0m
+[0;32mI (446) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (456) wifi_init: rx ba win: 6[0m
+[0;32mI (456) wifi_init: accept mbox: 6[0m
+[0;32mI (456) wifi_init: tcpip mbox: 32[0m
+[0;32mI (466) wifi_init: udp mbox: 6[0m
+[0;32mI (466) wifi_init: tcp mbox: 6[0m
+[0;32mI (466) wifi_init: tcp tx win: 5760[0m
+[0;32mI (476) wifi_init: tcp rx win: 5760[0m
+[0;32mI (476) wifi_init: tcp mss: 1440[0m
+[0;32mI (476) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (486) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (486) phy_init: phy_version 2620,f8f9319,Feb  6 2025,14:35:09[0m
+[0;32mI (536) wifi:mode : sta (80:65:99:41:23:a0) + softAP (80:65:99:41:23:a1)[0m
+[0;32mI (536) wifi:enable tsf[0m
+[0;32mI (536) wifi:Total power save buffer number: 16[0m
+[0;32mI (546) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (546) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (546) FIXED: STA started → connecting to Pi AP 'esp32-location-net'[0m
+[0;32mI (556) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.5.1[0m
+[0;32mI (676) wifi:new:<1,1>, old:<1,1>, ap:<1,1>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (676) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (686) wifi:Set ps type: 0, coexist: 0[0m
+
+[0;32mI (686) FIXED: WiFi Power Save disabled for FTM stability.[0m
+[0;32mI (686) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (696) wifi:state: assoc -> init (0x2c0)[0m
+[0;32mI (696) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (706) FIXED: Disconnected — retry 1/10[0m
+[0;33mW (3556) FIXED: Disconnected — retry 2/10[0m
+[0;32mI (3566) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3566) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3576) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3576) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3586) wifi:connected with esp32-location-net, aid = 1, channel 1, BW20, bssid = 2c:cf:67:6c:5f:88[0m
+[0;32mI (3586) wifi:security: WPA2-PSK, phy: bgn, rssi: -41[0m
+[0;32mI (3596) wifi:pm start, type: 0[0m
+
+[0;32mI (3596) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3606) wifi:<ba-add>idx:0 (ifx:0, 2c:cf:67:6c:5f:88), tid:7, ssn:0, winSize:64[0m
+[0;32mI (3666) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (3666) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (4616) esp_netif_handlers: sta ip: 192.168.4.10, mask: 255.255.255.0, gw: 192.168.4.1[0m
+[0;32mI (4616) FIXED: Got IP: 192.168.4.10[0m
+[0;32mI (4616) FIXED: WiFi ready  STA→Pi AP  AP-anchor ch1[0m
+[0;32mI (4626) MQTT: Publish task started  Core=0[0m
+[0;32mI (4626) MQTT: MQTT reporter init → mqtt://192.168.4.1:1883  (pub task on Core 1)[0m
+[0;32mI (4626) wifi:<ba-add>idx:1 (ifx:0, 2c:cf:67:6c:5f:88), tid:0, ssn:2, winSize:64[0m
+[0;32mI (4636) FIXED: FTM initiator task started  interval=1000ms[0m
+[0;32mI (4636) FIXED: FTM: scanning for responder SSID 'ftm-roaming-01'...[0m
+[0;32mI (4656) FIXED: --- Fixed Node 0 Ready (MQTT Disabled) ---[0m
+[0;32mI (4776) MQTT: Connected → mqtt://192.168.4.1:1883[0m
+[0;32mI (4846) FIXED:   Scan[0] SSID=ftm-roaming-01       RSSI=-31 BSSID=80:65:99:E9:CE:0F[0m
+[0;32mI (4846) FIXED:   ✓ Roaming node found  RSSI=-31 dBm[0m
+[0;32mI (4846) FIXED: FTM: responder in cache — starting sessions[0m
+[0;33mW (6346) FIXED: FTM session failed (status=3)[0m
+[0;33mW (7856) FIXED: FTM session failed (status=3)[0m
+[0;33mW (9356) FIXED: FTM session failed (status=3)[0m
+[0;33mW (10856) FIXED: FTM session failed (status=3)[0m
+[0;33mW (12356) FIXED: FTM session failed (status=3)[0m
+[0;33mW (13856) FIXED: FTM session failed (status=3)[0m
+[0;33mW (15366) FIXED: FTM session failed (status=3)[0m
+[0;33mW (16866) FIXED: FTM session failed (status=3)[0m
+[0;33mW (18366) FIXED: FTM session failed (status=3)[0m
+[0;33mW (19866) FIXED: FTM session failed (status=3)[0m
+[0;32mI (19866) FIXED: FTM: periodic re-scan (session 10)[0m
+[0;32mI (20066) FIXED:   Scan[0] SSID=ftm-roaming-01       RSSI=-30 BSSID=80:65:99:E9:CE:0F[0m
+[0;32mI (20066) FIXED:   ✓ Roaming node found  RSSI=-30 dBm[0m
+[0;33mW (21566) FIXED: FTM session failed (status=3)[0m
+[0;33mW (23066) FIXED: FTM session failed (status=3)[0m
+[0;33mW (24566) FIXED: FTM session failed (status=3)[0m
+[0;33mW (26066) FIXED: FTM session failed (status=3)[0m
+[0;33mW (27576) FIXED: FTM session failed (status=3)[0m
+[0;33mW (29076) FIXED: FTM session failed (status=3)[0m
+[0;33mW (30576) FIXED: FTM session failed (status=3)[0m
+[0;33mW (32076) FIXED: FTM session failed (status=3)[0m
+[0;33mW (33576) FIXED: FTM session failed (status=3)[0m
+[0;33mW (35086) FIXED: FTM session failed (status=3)[0m
+[0;32mI (35086) FIXED: FTM: periodic re-scan (session 20)[0m
+[0;32mI (35286) FIXED:   Scan[0] SSID=ftm-roaming-01       RSSI=-32 BSSID=80:65:99:E9:CE:0F[0m
+[0;32mI (35286) FIXED:   ✓ Roaming node found  RSSI=-32 dBm[0m
+[0;33mW (36786) FIXED: FTM session failed (status=3)[0m
+[0;33mW (38286) FIXED: FTM session failed (status=3)[0m
+[0;33mW (39786) FIXED: FTM session failed (status=3)[0m
+[0;33mW (41286) FIXED: FTM session failed (status=3)[0m
+[0;33mW (42796) FIXED: FTM session failed (status=3)[0m
+[0;33mW (44296) FIXED: FTM session failed (status=3)[0m
+[0;33mW (45796) FIXED: FTM session failed (status=3)[0m
+[0;33mW (47296) FIXED: FTM session failed (status=3)[0m
+[0;33mW (48796) FIXED: FTM session failed (status=3)[0m
+[0;33mW (50306) FIXED: FTM session failed (status=3)[0m
+[0;32mI (50306) FIXED: FTM: periodic re-scan (session 30)[0m
+[0;32mI (50506) FIXED:   Scan[0] SSID=ftm-roaming-01       RSSI=-34 BSSID=80:65:99:E9:CE:0F[0m
+[0;32mI (50506) FIXED:   ✓ Roaming node found  RSSI=-34 dBm[0m
+[0;33mW (52006) FIXED: FTM session failed (status=3)[0m
+[0;33mW (53506) FIXED: FTM session failed (status=3)[0m
+[0;33mW (55006) FIXED: FTM session failed (status=3)[0m
+[0;33mW (56506) FIXED: FTM session failed (status=3)[0m
+[0;33mW (58016) FIXED: FTM session failed (status=3)[0m
+[0;33mW (59516) FIXED: FTM session failed (status=3)[0m
+[0;33mW (61016) FIXED: FTM session failed (status=3)[0m
+[0;33mW (62516) FIXED: FTM session failed (status=3)[0m
+[0;33mW (64016) FIXED: FTM session failed (status=3)[0m
+[0;33mW (65526) FIXED: FTM session failed (status=3)[0m
+[0;32mI (65526) FIXED: FTM: periodic re-scan (session 40)[0m
+[0;32mI (65726) FIXED:   Scan[0] SSID=ftm-roaming-01       RSSI=-34 BSSID=80:65:99:E9:CE:0F[0m
+[0;32mI (65726) FIXED:   ✓ Roaming node found  RSSI=-34 dBm[0m
+[0;33mW (67226) FIXED: FTM session failed (status=3)[0m
+[0;33mW (68726) FIXED: FTM session failed (status=3)[0m
+[0;33mW (70226) FIXED: FTM session failed (status=3)[0m
+[0;33mW (71736) FIXED: FTM session failed (status=3)[0m
+[0;33mW (73236) FIXED: FTM session failed (status=3)[0m
+[0;33mW (74736) FIXED: FTM session failed (status=3)[0m
+[0;33mW (76236) FIXED: FTM session failed (status=3)[0m
+[0;33mW (77736) FIXED: FTM session failed (status=3)[0m
+[0;33mW (79246) FIXED: FTM session failed (status=3)[0m
+[0;33mW (80746) FIXED: FTM session failed (status=3)[0m
+[0;32mI (80746) FIXED: FTM: periodic re-scan (session 50)[0m
+[0;32mI (80946) FIXED:   Scan[0] SSID=ftm-roaming-01       RSSI=-36 BSSID=80:65:99:E9:CE:0F[0m
+[0;32mI (80946) FIXED:   ✓ Roaming node found  RSSI=-36 dBm[0m
+[0;33mW (82446) FIXED: FTM session failed (status=3)[0m
+[0;33mW (83946) FIXED: FTM session failed (status=3)[0m
+[0;33mW (85446) FIXED: FTM session failed (status=3)[0m
+[0;33mW (86946) FIXED: FTM session failed (status=3)[0m
+[0;33mW (88456) FIXED: FTM session failed (status=3)[0m
+[0;33mW (89956) FIXED: FTM session failed (status=3)[0m
+[0;33mW (91456) FIXED: FTM session failed (status=3)[0m
+[0;33mW (92956) FIXED: FTM session failed (status=3)[0m
+[0;33mW (94456) FIXED: FTM session failed (status=3)[0m
+[0;33mW (95966) FIXED: FTM session failed (status=3)[0m
+[0;32mI (95966) FIXED: FTM: periodic re-scan (session 60)[0m
+[0;32mI (96166) FIXED:   Scan[0] SSID=ftm-roaming-01       RSSI=-35 BSSID=80:65:99:E9:CE:0F[0m
+[0;32mI (96166) FIXED:   ✓ Roaming node found  RSSI=-35 dBm[0m
+[0;33mW (97666) FIXED: FTM session failed (status=3)[0m
+[0;33mW (99166) FIXED: FTM session failed (status=3)[0m
+[0;33mW (100666) FIXED: FTM session failed (status=3)[0m
+[0;33mW (102166) FIXED: FTM session failed (status=3)[0m
+[0;33mW (103676) FIXED: FTM session failed (status=3)[0m
+[0;33mW (105176) FIXED: FTM session failed (status=3)[0m
+[0;33mW (106676) FIXED: FTM session failed (status=3)[0m
+[0;33mW (108176) FIXED: FTM session failed (status=3)[0m
+[0;33mW (109676) FIXED: FTM session failed (status=3)[0m
+[0;33mW (111186) FIXED: FTM session failed (status=3)[0m
+[0;32mI (111186) FIXED: FTM: periodic re-scan (session 70)[0m
+[0;32mI (111386) FIXED:   Scan[0] SSID=ftm-roaming-01       RSSI=-36 BSSID=80:65:99:E9:CE:0F[0m
+[0;32mI (111386) FIXED:   ✓ Roaming node found  RSSI=-36 dBm[0m
+[0;33mW (112886) FIXED: FTM session failed (status=3)[0m
+[0;33mW (114386) FIXED: FTM session failed (status=3)[0m
+[0;33mW (115886) FIXED: FTM session failed (status=3)[0m
+[0;33mW (117386) FIXED: FTM session failed (status=3)[0m
+[0;33mW (118896) FIXED: FTM session failed (status=3)[0m
+[0;33mW (120396) FIXED: FTM session failed (status=3)[0m
+[0;33mW (121896) FIXED: FTM session failed (status=3)[0m
+[0;33mW (123396) FIXED: FTM session failed (status=3)[0m
+[0;33mW (124896) FIXED: FTM session failed (status=3)[0m
+[0;33mW (126406) FIXED: FTM session failed (status=3)[0m
+[0;32mI (126406) FIXED: FTM: periodic re-scan (session 80)[0m
+[0;32mI (126606) FIXED:   Scan[0] SSID=ftm-roaming-01       RSSI=-34 BSSID=80:65:99:E9:CE:0F[0m
+[0;32mI (126606) FIXED:   ✓ Roaming node found  RSSI=-34 dBm[0m
+[0;33mW (128106) FIXED: FTM session failed (status=3)[0m
+[0;33mW (129606) FIXED: FTM session failed (status=3)[0m
+[0;33mW (131106) FIXED: FTM session failed (status=3)[0m
+[0;33mW (132616) FIXED: FTM session failed (status=3)[0m
+[0;33mW (134116) FIXED: FTM session failed (status=3)[0m
+[0;33mW (135616) FIXED: FTM session failed (status=3)[0m
+[0;33mW (137116) FIXED: FTM session failed (status=3)[0m
+[0;33mW (138616) FIXED: FTM session failed (status=3)[0m
+[0;33mW (140126) FIXED: FTM session failed (status=3)[0m
+[0;33mW (141626) FIXED: FTM session failed (status=3)[0m
+[0;32mI (141626) FIXED: FTM: periodic re-scan (session 90)[0m
+[0;32mI (141826) FIXED:   Scan[0] SSID=ftm-roaming-01       RSSI=-32 BSSID=80:65:99:E9:CE:0F[0m
+[0;32mI (141826) FIXED:   ✓ Roaming node found  RSSI=-32 dBm[0m
+[0;33mW (143326) FIXED: FTM session failed (status=3)[0m
+[0;33mW (144826) FIXED: FTM session failed (status=3)[0m
+[0;33mW (146326) FIXED: FTM session failed (status=3)[0m
+[0;33mW (147826) FIXED: FTM session failed (status=3)[0m
+[0;33mW (149336) FIXED: FTM session failed (status=3)[0m
+[0;33mW (150836) FIXED: FTM session failed (status=3)[0m
+[0;33mW (152336) FIXED: FTM session failed (status=3)[0m
+[0;33mW (153836) FIXED: FTM session failed (status=3)[0m
+[0;33mW (155336) FIXED: FTM session failed (status=3)[0m
+[0;33mW (156846) FIXED: FTM session failed (status=3)[0m
+[0;32mI (156846) FIXED: FTM: periodic re-scan (session 100)[0m
+[0;32mI (157046) FIXED:   Scan[0] SSID=ftm-roaming-01       RSSI=-31 BSSID=80:65:99:E9:CE:0F[0m
+[0;32mI (157046) FIXED:   ✓ Roaming node found  RSSI=-31 dBm[0m
+[0;33mW (158546) FIXED: FTM session failed (status=3)[0m
+[0;33mW (160046) FIXED: FTM session failed (status=3)[0m
+[0;33mW (161546) FIXED: FTM session failed (status=3)[0m
+[0;33mW (163046) FIXED: FTM session failed (status=3)[0m
+[0;33mW (164556) FIXED: FTM session failed (status=3)[0m
+[0;33mW (166056) FIXED: FTM session failed (status=3)[0m
+[0;33mW (167556) FIXED: FTM session failed (status=3)[0m
+[0;33mW (169056) FIXED: FTM session failed (status=3)[0m
+[0;33mW (170556) FIXED: FTM session failed (status=3)[0m
+[0;33mW (172066) FIXED: FTM session failed (status=3)[0m
+[0;32mI (172066) FIXED: FTM: periodic re-scan (session 110)[0m
+[0;32mI (172266) FIXED:   Scan[0] SSID=ftm-roaming-01       RSSI=-36 BSSID=80:65:99:E9:CE:0F[0m
+[0;32mI (172266) FIXED:   ✓ Roaming node found  RSSI=-36 dBm[0m
+[0;33mW (173766) FIXED: FTM session failed (status=3)[0m
+[0;33mW (175266) FIXED: FTM session failed (status=3)[0m
+[0;33mW (176766) FIXED: FTM session failed (status=3)[0m
+[0;33mW (178266) FIXED: FTM session failed (status=3)[0m
+[0;33mW (179776) FIXED: FTM session failed (status=3)[0m
+[0;33mW (181276) FIXED: FTM session failed (status=3)[0m
+[0;33mW (182776) FIXED: FTM session failed (status=3)[0m
+[0;33mW (184276) FIXED: FTM session failed (status=3)[0m
+[0;33mW (185776) FIXED: FTM session failed (status=3)[0m
+[0;33mW (187286) FIXED: FTM session failed (status=3)[0m
+[0;32mI (187286) FIXED: FTM: periodic re-scan (session 120)[0m
+[0;32mI (187486) FIXED:   Scan[0] SSID=ftm-roaming-01       RSSI=-33 BSSID=80:65:99:E9:CE:0F[0m
+[0;32mI (187486) FIXED:   ✓ Roaming node found  RSSI=-33 dBm[0m
+[0;33mW (188986) FIXED: FTM session failed (status=3)[0m
+[0;33mW (190486) FIXED: FTM session failed (status=3)[0m
+[0;33mW (191986) FIXED: FTM session failed (status=3)[0m

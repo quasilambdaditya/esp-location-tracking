@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/home/aditya/esp/esp32-location-mesh/roaming_node/build/CMakeFiles/bootloader
+/home/aditya/esp/esp32-location-mesh/roaming_node/build/CMakeFiles/bootloader.rule
+/home/aditya/esp/esp32-location-mesh/roaming_node/build/CMakeFiles/bootloader-complete.rule
+/home/aditya/esp/esp32-location-mesh/roaming_node/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/home/aditya/esp/esp32-location-mesh/roaming_node/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/home/aditya/esp/esp32-location-mesh/roaming_node/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/home/aditya/esp/esp32-location-mesh/roaming_node/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/home/aditya/esp/esp32-location-mesh/roaming_node/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/home/aditya/esp/esp32-location-mesh/roaming_node/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/home/aditya/esp/esp32-location-mesh/roaming_node/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

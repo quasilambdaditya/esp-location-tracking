@@ -1,0 +1,2 @@
+source /home/aditya/esp/esp32-location-mesh/roaming_node/build/bootloader/gdbinit/symbols
+source /home/aditya/esp/esp32-location-mesh/roaming_node/build/bootloader/gdbinit/connect

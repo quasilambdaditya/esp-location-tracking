@@ -1,0 +1,94 @@
+Command: /home/aditya/.espressif/python_env/idf5.5_py3.14_env/bin/python /home/aditya/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB1 -b 115200 --toolchain-prefix xtensa-esp32s2-elf- --target esp32s2 --revision 0 /home/aditya/esp/esp32-location-mesh/roaming_node/build/roaming_node.elf /home/aditya/esp/esp32-location-mesh/roaming_node/build/bootloader/bootloader.elf -m '/home/aditya/.espressif/python_env/idf5.5_py3.14_env/bin/python' '/home/aditya/esp/esp-idf/tools/idf.py' '-p' '/dev/ttyUSB1'
+ESP-ROM:esp32s2-rc4-20191025
+Build:Oct 25 2019
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3ffe5110,len:0x1690
+load:0x4004a000,len:0xb18
+load:0x4004e000,len:0x33d0
+entry 0x4004a1c4
+[0;32mI (21) boot: ESP-IDF v5.5.1 2nd stage bootloader[0m
+[0;32mI (21) boot: compile time Apr  8 2026 22:04:08[0m
+[0;32mI (22) boot: chip revision: v1.0[0m
+[0;32mI (22) boot: efuse block revision: v0.2[0m
+[0;32mI (26) boot.esp32s2: SPI Speed      : 80MHz[0m
+[0;32mI (30) boot.esp32s2: SPI Mode       : DIO[0m
+[0;32mI (33) boot.esp32s2: SPI Flash Size : 2MB[0m
+[0;32mI (37) boot: Enabling RNG early entropy source...[0m
+[0;32mI (41) boot: Partition Table:[0m
+[0;32mI (44) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (50) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (57) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (63) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (70) boot: End of partition table[0m
+[0;32mI (73) esp_image: segment 0: paddr=00010020 vaddr=3f000020 size=19914h (104724) map[0m
+[0;32mI (102) esp_image: segment 1: paddr=0002993c vaddr=3ffcab90 size=038c4h ( 14532) load[0m
+[0;32mI (106) esp_image: segment 2: paddr=0002d208 vaddr=40024000 size=02e10h ( 11792) load[0m
+[0;32mI (109) esp_image: segment 3: paddr=00030020 vaddr=40080020 size=81each (532140) map[0m
+[0;32mI (221) esp_image: segment 4: paddr=000b1ed4 vaddr=40026e10 size=13d7ch ( 81276) load[0m
+[0;32mI (242) esp_image: segment 5: paddr=000c5c58 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (253) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (253) boot: Disabling RNG early entropy source...[0m
+[0;32mI (263) cache: Instruction cache 	: size 8KB, 4Ways, cache line size 32Byte[0m
+[0;32mI (263) cache: Data cache 		: size 8KB, 4Ways, cache line size 32Byte[0m
+[0;32mI (278) cpu_start: Unicore app[0m
+[0;32mI (286) cpu_start: Pro cpu start user code[0m
+[0;32mI (286) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (286) app_init: Application information:[0m
+[0;32mI (286) app_init: Project name:     roaming_node[0m
+[0;32mI (290) app_init: App version:      1[0m
+[0;32mI (293) app_init: Compile time:     Apr  9 2026 00:32:46[0m
+[0;32mI (298) app_init: ELF file SHA256:  ac2e1ecd9...[0m
+[0;32mI (303) app_init: ESP-IDF:          v5.5.1[0m
+[0;32mI (307) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (310) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (314) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (318) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (325) heap_init: At 3FFD2720 len 000298E0 (166 KiB): RAM[0m
+[0;32mI (330) heap_init: At 3FFFC000 len 00003A10 (14 KiB): RAM[0m
+[0;32mI (335) heap_init: At 3FF9E000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (341) spi_flash: detected chip: generic[0m
+[0;32mI (344) spi_flash: flash io: dio[0m
+[0;33mW (347) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (360) main_task: Started on CPU0[0m
+[0;32mI (360) main_task: Calling app_main()[0m
+[0;32mI (360) ROAMING: ========== Roaming Node 1 Booting ==========[0m
+[0;32mI (390) wifi:wifi driver task: 3ffd7f38, prio:23, stack:6656, core=0[0m
+[0;32mI (400) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (400) wifi:wifi certification version: v7.0[0m
+[0;32mI (400) wifi:config NVS flash: enabled[0m
+[0;32mI (400) wifi:config nano formatting: disabled[0m
+[0;32mI (400) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (410) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (410) wifi:Init management short buffer num: 32[0m
+[0;32mI (410) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (420) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (420) wifi:Init static rx buffer num: 10[0m
+[0;32mI (430) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (430) wifi_init: rx ba win: 6[0m
+[0;32mI (430) wifi_init: accept mbox: 6[0m
+[0;32mI (440) wifi_init: tcpip mbox: 32[0m
+[0;32mI (440) wifi_init: udp mbox: 6[0m
+[0;32mI (440) wifi_init: tcp mbox: 6[0m
+[0;32mI (440) wifi_init: tcp tx win: 5760[0m
+[0;32mI (450) wifi_init: tcp rx win: 5760[0m
+[0;32mI (450) wifi_init: tcp mss: 1440[0m
+[0;32mI (450) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (460) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (460) phy_init: phy_version 2620,f8f9319,Feb  6 2025,14:35:09[0m
+[0;32mI (510) wifi:mode : softAP (80:65:99:e9:ce:0f)[0m
+[0;32mI (510) wifi:Total power save buffer number: 16[0m
+[0;32mI (510) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (520) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (520) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.6.1[0m
+[0;32mI (530) wifi:Set ps type: 0, coexist: 0[0m
+
+[0;32mI (530) ROAMING: AP MAC: 80:65:99:E9:CE:0F[0m
+[0;32mI (530) ROAMING: FTM responder SSID: ftm-roaming-01 channel: 1 (AP-ONLY)[0m
+[0;32mI (540) ESPNOW: espnow [version: 2.0] init[0m
+[0;32mI (550) ROAMING: ESP-NOW beacon initialised on ch1 (AP interface)[0m
+[0;32mI (550) ROAMING: Beacon task started  interval=1000ms  ch=1[0m
+[0;32mI (560) ROAMING: ========== Roaming Node 1 Ready ==========[0m
+[0;32mI (560) ROAMING: FTM responder: active  |  Beacon: 1000ms interval[0m
+[0;32mI (570) main_task: Returned from app_main()[0m
