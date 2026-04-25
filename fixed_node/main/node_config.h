@@ -23,7 +23,7 @@
 #define FTM_FRAME_COUNT         16
 
 
-#define FTM_BURST_PERIOD_MS     2  // time between each burst og 16 frames, 2 -> 200ms
+#define FTM_BURST_PERIOD_MS     2 // time between each burst og 16 frames, 2 -> 200ms
 
 /*
  * FTM_INTERVAL_MS: how often this node initiates a new FTM session.
@@ -32,7 +32,7 @@
  */
 #define FTM_INTERVAL_MS         (1000 + NODE_ID * 250)
 
-#define FTM_TIMEOUT_MS          2000
+#define FTM_TIMEOUT_MS          1000
 
 #define FTM_MAX_DISTANCE_M      30.0f  // distances larger than this are garbage
 

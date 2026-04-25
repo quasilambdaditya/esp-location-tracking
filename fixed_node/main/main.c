@@ -129,14 +129,22 @@ static void ftm_event_handler(void *arg, esp_event_base_t base,
 
     if (report->status != FTM_STATUS_SUCCESS) {
         ESP_LOGW(TAG, "FTM session failed (status=%d)", report->status);
+        
+        if (report->ftm_report_data) {
+            free(report->ftm_report_data);
+        }
         return;
     }
 
-    float rtt_s   = (float)report->rtt_est * 1e-12f;
+    float rtt_s   = (float)report->rtt_est * 1e-9f;
     float dist_m  = rtt_s * 3e8f / 2.0f;
 
     if (dist_m < 0.1f || dist_m > FTM_MAX_DISTANCE_M) {
         ESP_LOGW(TAG, "FTM distance %.2fm out of range — discarding", dist_m);
+        
+        if (report->ftm_report_data) {
+            free(report->ftm_report_data);
+        }
         return;
     }
 
@@ -161,6 +169,10 @@ static void ftm_event_handler(void *arg, esp_event_base_t base,
     ESP_LOGI(TAG, "FTM: RTT=%lluPs → raw=%.2fm smooth=%.2fm (%d frames)",
              (unsigned long long)report->rtt_est, dist_m, dist_smooth,
              report->ftm_report_num_entries);
+
+    if (report->ftm_report_data) {
+        free(report->ftm_report_data);
+    }
 }
 
 /* ── FTM scan helper ──────────────────────────────────────────────── */
@@ -225,36 +237,15 @@ static bool ftm_scan_for_responder(void)
 
 static void ftm_task(void *pv)
 {
-    ESP_LOGI(TAG, "FTM initiator task started  interval=%dms", FTM_INTERVAL_MS);
-
     xEventGroupWaitBits(s_wifi_eg, WIFI_CONNECTED_BIT,
                         pdFALSE, pdTRUE, portMAX_DELAY);
 
-    /* Initial scan — must succeed before first FTM session */
-    ESP_LOGI(TAG, "FTM: scanning for responder SSID '%s'...", FTM_RESPONDER_SSID);
-    int scan_attempts = 0;
-    while (!ftm_scan_for_responder()) {
-        scan_attempts++;
-        ESP_LOGW(TAG, "FTM: responder not found (attempt %d) — retrying in 2s",
-                 scan_attempts);
-        vTaskDelay(pdMS_TO_TICKS(2000));
-    }
-    ESP_LOGI(TAG, "FTM: responder in cache — starting sessions");
-
     TickType_t last_wake = xTaskGetTickCount();
-    int session_count = 0;
 
-    while (1) {
-        // Periodic re-scan to refresh cache
-        if (session_count > 0 && (session_count % FTM_RESCAN_INTERVAL) == 0) {
-            ESP_LOGI(TAG, "FTM: periodic re-scan (session %d)", session_count);
-            ftm_scan_for_responder();
-        }
-
+    for (;;) {
         wifi_ftm_initiator_cfg_t ftm_cfg = {
-            .resp_mac = ROAMING_NODE_BSSID, 
-            .channel = 1,
-            .frm_count = FTM_FRAME_COUNT,
+            .channel      = WIFI_CHANNEL,
+            .frm_count    = FTM_FRAME_COUNT,
             .burst_period = FTM_BURST_PERIOD_MS,
         };
         memcpy(ftm_cfg.resp_mac, s_roaming_bssid, 6);
@@ -262,18 +253,27 @@ static void ftm_task(void *pv)
         xEventGroupClearBits(s_ftm_eg, FTM_DONE_BIT);
 
         esp_err_t ret = esp_wifi_ftm_initiate_session(&ftm_cfg);
-        if (ret != ESP_OK) {
-            ESP_LOGE(TAG, "ftm_initiate_session: %s", esp_err_to_name(ret));
-        } else {
+
+        if (ret == ESP_OK) {
             EventBits_t bits = xEventGroupWaitBits(
                 s_ftm_eg, FTM_DONE_BIT,
                 pdTRUE, pdTRUE,
-                pdMS_TO_TICKS(FTM_TIMEOUT_MS));
-            if (!(bits & FTM_DONE_BIT))
-                ESP_LOGW(TAG, "FTM session timed out");
+                pdMS_TO_TICKS(FTM_TIMEOUT_MS)
+            );
+            if (!(bits & FTM_DONE_BIT)) {
+                ESP_LOGW(TAG, "FTM timed out");
+            }
+        } else {
+            ESP_LOGE(TAG, "ftm_initiate_session: %s", esp_err_to_name(ret));
         }
 
-        session_count++;
+        // Always explicitly end the session — driver does NOT auto-free
+        // its internal buffer between sessions regardless of outcome.
+        esp_wifi_ftm_end_session();
+
+        // Give the driver one tick to process the end before next initiate
+        vTaskDelay(pdMS_TO_TICKS(10));
+
         vTaskDelayUntil(&last_wake, pdMS_TO_TICKS(FTM_INTERVAL_MS));
     }
 }

@@ -1,7 +1,7 @@
 {
     "version":            "1.2",
     "project_name":       "fixed_node",
-    "project_version":    "1",
+    "project_version":    "f86eb77-dirty",
     "project_path":       "/home/aditya/esp/esp32-location-mesh/fixed_node",
     "idf_path":           "/home/aditya/esp/esp-idf",
     "build_dir":          "/home/aditya/esp/esp32-location-mesh/fixed_node/build",
